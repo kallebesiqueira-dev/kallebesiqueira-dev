@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-kallebe.svg",
+  "backgroundColor": "#0b0912",
+  "foregroundColor": "#e6e1f5",
+  "strongColor": "#ffffff",
+  "weakColor": "#9a8fbf",
+  "radarColor": "#a855f7",
+  "growingAnimation": true,
+  "contribColors": ["#1a1429", "#3b1f73", "#6d28d9", "#a855f7", "#e9d5ff"]
+}
