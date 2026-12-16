@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=200&section=header&text=Kallebe%20Gallo&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20AI%20Engineer&descAlignY=58&descSize=22&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0912,50:7c3aed,100:d946ef&height=200&section=header&text=Kallebe%20Gallo&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20AI%20Engineer&descAlignY=58&descSize=22&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=700&lines=I+build+AI+products+that+ship+to+production;LLM+apps+%C2%B7+AI+agents+%C2%B7+automation;Multi-tenant+SaaS+%C2%B7+FastAPI+%C2%B7+Next.js+%C2%B7+PostgreSQL;Open+to+full-time+and+contract+work)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=I+build+AI+products+that+ship+to+production;LLM+apps+%C2%B7+AI+agents+%C2%B7+automation;Multi-tenant+SaaS+%C2%B7+FastAPI+%C2%B7+Next.js+%C2%B7+PostgreSQL;Open+to+full-time+and+contract+work)](https://git.io/typing-svg)
 
 <a href="https://www.linkedin.com/in/kallebe-gallo-a55b01211" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:kallebesiqueira@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://kallebegallo.ctrlagency.dev" target="_blank"><img src="https://img.shields.io/badge/Portfolio-6E40C9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://kallebegallo.ctrlagency.dev" target="_blank"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <img src="https://img.shields.io/badge/Open%20to%20work-2ea44f?style=for-the-badge" alt="Open to work"/>
 
 </div>
@@ -28,75 +28,51 @@ What I like to build:
 
 ---
 
-## 🚀 Featured projects
+## Contributions
 
-| Project | What it is | Stack |
-|---|---|---|
-| **[GALLO CRM](https://github.com/kallebesiqueira-dev/crm_gallo)** · [live](https://gallo-crm.vercel.app/) | Multi-tenant CRM in production — AI lead scoring, sales assistant, pipeline → quotes → e-signature, 7 languages | FastAPI · Next.js · PostgreSQL RLS · Stripe · Docker |
-| **[Inbox AI](https://github.com/kallebesiqueira-dev/Inbox-AI)** · [live](https://inbox-ai-client-gamma.vercel.app) | AI email automation for B2B back offices — classifies mail, drafts replies, surfaces opportunities | TypeScript · React · Node.js · LLMs |
-| **[Alívio do Professor](https://github.com/kallebesiqueira-dev/alivio-do-professor)** | AI grading SaaS for Brazilian teachers with a provider-agnostic LLM layer | Next.js · Supabase · OpenAI / Anthropic / Groq |
-| **[Agenda Easy](https://github.com/kallebesiqueira-dev/agenda-easy-it)** · [live](https://agenda-easy-it.vercel.app) | Online booking SaaS for salons, barbershops and clinics — public booking page, team shifts, plans | Next.js · Supabase · Stripe |
-| **[La mia piccola storia](https://github.com/kallebesiqueira-dev/la-mia-piccola-storia)** · [live](https://la-mia-piccola-storia.vercel.app) | Scroll-driven storytelling site with rich animation and i18n | React · GSAP · Framer Motion |
+<div align="center">
+<img src="./profile-3d-contrib/profile-kallebe.svg" width="100%" alt="3D contribution graph"/>
+</div>
 
----
+## Stack
 
-## 🧪 How I work
+<div align="center">
+<img src="./assets/stack.svg" width="100%" alt="Stack: TypeScript, React, Next.js, Tailwind, Postgres, Prisma, Supabase, Node.js, Python, FastAPI, Vercel, Stripe, Docker, Anthropic, Claude, GitHub, Git, GitHub Actions"/>
+</div>
 
-- **Production first** — GALLO CRM runs with **6 CI pipelines** (backend, frontend, E2E, Docker, security scan, DB backup) and **60+ test files**; migrations, backups and monitoring are part of the product, not an afterthought
-- **Security by default** — tenant isolation in the database (PostgreSQL RLS), MFA, refresh-token rotation, audit trails, GDPR tooling
-- **AI-assisted, engineer-owned** — I use AI coding agents (Claude Code) daily to move faster, and I own the architecture, the reviews and the tests
-- **Clear communication** — written specs, issues and READMEs; I work in Portuguese, Italian and English
+## Security
 
----
+<div align="center">
+<img src="./assets/security.svg" width="100%" alt="Secure by default: 6 CI pipelines, 60+ test files, Postgres RLS, MFA"/>
+</div>
 
-## 🛠️ Tech stack
+Security is part of the product, not an afterthought: tenant isolation in the database (PostgreSQL RLS), MFA, refresh-token rotation, audit trails, GDPR tooling, plus CI for backend, frontend, E2E, Docker, security scan and DB backup.
 
-**AI & LLMs**<br/>
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square"/>
-<img src="https://img.shields.io/badge/Prompt%20engineering-6E40C9?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI%20agents-6E40C9?style=flat-square"/>
+## How I build
 
-**Backend**<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/>
+<div align="center">
+<img src="./assets/how-i-build.svg" width="100%" alt="How I build: AI orchestration with human review"/>
+</div>
 
-**Frontend**<br/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black"/>
+I work as an AI orchestrator. I write the spec and the guardrails, coding agents (mostly Claude Code) do the groundwork, and I own the architecture, the reviews and the tests before anything ships.
 
-**DevOps**<br/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
+## Products
 
----
-
-## 🌍 Languages
-
-Português · Italiano · English
+<p align="center">
+<a href="https://github.com/kallebesiqueira-dev/crm_gallo"><img src="./assets/product-gallo-crm.svg" width="49%" alt="GALLO CRM"/></a>
+<a href="https://github.com/kallebesiqueira-dev/Inbox-AI"><img src="./assets/product-inbox-ai.svg" width="49%" alt="Inbox AI"/></a>
+</p>
+<p align="center">
+<a href="https://github.com/kallebesiqueira-dev/agenda-easy-it"><img src="./assets/product-agenda-easy.svg" width="49%" alt="Agenda Easy"/></a>
+<a href="https://github.com/kallebesiqueira-dev/alivio-do-professor"><img src="./assets/product-alivio-do-professor.svg" width="49%" alt="Alívio do Professor"/></a>
+</p>
 
 ---
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kallebesiqueira-dev&theme=tokyonight" height="175em" alt="GitHub stats"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kallebesiqueira-dev&theme=tokyonight" height="175em" alt="Languages"/>
-
-<br/><br/>
-
 ⭐ If one of my projects helps you, a star is always appreciated!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:0d1117&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d946ef,50:7c3aed,100:0b0912&height=120&section=footer" width="100%"/>
 
 </div>
