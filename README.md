@@ -28,12 +28,6 @@ What I like to build:
 
 ---
 
-## Contributions
-
-<div align="center">
-<img src="./profile-3d-contrib/profile-kallebe.svg" width="100%" alt="3D contribution graph"/>
-</div>
-
 ## Stack
 
 <div align="center">
@@ -66,6 +60,12 @@ I work as an AI orchestrator. I write the spec and the guardrails, coding agents
 <a href="https://github.com/kallebesiqueira-dev/agenda-easy-it"><img src="./assets/product-agenda-easy.svg" width="49%" alt="Agenda Easy"/></a>
 <a href="https://github.com/kallebesiqueira-dev/alivio-do-professor"><img src="./assets/product-alivio-do-professor.svg" width="49%" alt="Alívio do Professor"/></a>
 </p>
+
+## Contributions
+
+<div align="center">
+<img src="./profile-3d-contrib/profile-kallebe.svg" width="100%" alt="3D contribution graph"/>
+</div>
 
 ---
 
