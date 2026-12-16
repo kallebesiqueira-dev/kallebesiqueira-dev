@@ -13,18 +13,13 @@
 
 ---
 
-## 👋 About me
+## About me
 
-I'm a **Full-Stack AI Engineer** working between **Italy and Brazil**. I design and ship complete products — from the database schema and the API to the UI, the LLM layer, the billing and the deploy pipeline.
+<div align="center">
+<img src="./assets/about.svg" width="100%" alt="Full-Stack AI Engineer working between Italy and Brazil. I build AI products, multi-tenant SaaS, automation and products people enjoy using."/>
+</div>
 
-What I like to build:
-
-- 🤖 **AI products** — LLM features with a provider-agnostic layer (OpenAI · Anthropic · Groq), AI assistants, lead scoring, email triage and automated replies with a human in the loop
-- 🏢 **Multi-tenant SaaS** — tenant isolation with PostgreSQL row-level security, Stripe billing, i18n, audit trails, background workers
-- ⚙️ **Automation** — WhatsApp Cloud API campaigns, flow-based automations, scrapers and CRM pipelines that save hours of manual work
-- 🎨 **Products people enjoy using** — fast, responsive interfaces with Next.js, React and motion
-
-> **Open to full-time and contract roles** — Switzerland, Italy or remote. Let's talk: **kallebesiqueira@gmail.com**
+> **Open to full-time and contract roles** · Switzerland, Italy or remote · Let's talk: **kallebesiqueira@gmail.com**
 
 ---
 
